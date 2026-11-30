@@ -9845,8 +9845,8 @@ window.__DASHBOARD_DATA__ = {
               "reviewsText": "2600+",
               "bad": 172,
               "badText": "172",
-              "goodRate": 0.9440000000000001,
-              "goodRateText": "94.4%"
+              "goodRate": 0.945,
+              "goodRateText": "94.5%"
             }
           ],
           "reviews": [
