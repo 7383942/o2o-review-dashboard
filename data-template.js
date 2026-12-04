@@ -5,7 +5,7 @@ window.__DASHBOARD_DATA__ = {
       "skus": [
         {
           "skuName": "0蔗糖希腊90g3联",
-          "updatedAt": "2026-12-03",
+          "updatedAt": "2026-12-04",
           "daily": [
             {
               "date": "2026-08-13",
@@ -699,9 +699,32 @@ window.__DASHBOARD_DATA__ = {
               "badText": "509",
               "goodRate": 0.9590000000000001,
               "goodRateText": "95.9%"
+            },
+            {
+              "date": "2026-12-04",
+              "reviews": 12000,
+              "reviewsText": "12000+",
+              "bad": 511,
+              "badText": "511",
+              "goodRate": 0.9590000000000001,
+              "goodRateText": "95.9%"
             }
           ],
           "reviews": [
+            {
+              "date": "2026-12-03",
+              "city": "苏州",
+              "user": "咩**咩",
+              "tag": "日期与描述不符",
+              "content": "日期过半，我还买了很多"
+            },
+            {
+              "date": "2026-12-03",
+              "city": "-",
+              "user": "H**9",
+              "tag": "口感/口味不佳",
+              "content": "感觉全是淀粉，不甜不酸，什么味道没有"
+            },
             {
               "date": "2026-12-03",
               "city": "-",
@@ -5230,7 +5253,7 @@ window.__DASHBOARD_DATA__ = {
             },
             {
               "word": "味道",
-              "count": 50
+              "count": 51
             },
             {
               "word": "不好吃",
@@ -5272,7 +5295,7 @@ window.__DASHBOARD_DATA__ = {
         },
         {
           "skuName": "原味希腊90g3联",
-          "updatedAt": "2026-12-03",
+          "updatedAt": "2026-12-04",
           "daily": [
             {
               "date": "2026-08-13",
@@ -5966,9 +5989,32 @@ window.__DASHBOARD_DATA__ = {
               "badText": "77",
               "goodRate": 0.9620000000000001,
               "goodRateText": "96.2%"
+            },
+            {
+              "date": "2026-12-04",
+              "reviews": 1900,
+              "reviewsText": "1900+",
+              "bad": 79,
+              "badText": "79",
+              "goodRate": 0.9620000000000001,
+              "goodRateText": "96.2%"
             }
           ],
           "reviews": [
+            {
+              "date": "2026-12-03",
+              "city": "东莞",
+              "user": "L**世",
+              "tag": "口感/口味不佳",
+              "content": "没吃过屎的可以试试"
+            },
+            {
+              "date": "2026-12-03",
+              "city": "天津",
+              "user": "悟**断",
+              "tag": "商品变形/破损/撒漏",
+              "content": "不应该是成排的吗？这些酸奶是从土里捡出来的吗？非常差的一次体验"
+            },
             {
               "date": "2026-12-03",
               "city": "太原",
@@ -6563,7 +6609,7 @@ window.__DASHBOARD_DATA__ = {
         },
         {
           "skuName": "0蔗糖希腊90g单杯",
-          "updatedAt": "2026-12-03",
+          "updatedAt": "2026-12-04",
           "daily": [
             {
               "date": "2026-08-13",
@@ -7257,9 +7303,46 @@ window.__DASHBOARD_DATA__ = {
               "badText": "289",
               "goodRate": 0.953,
               "goodRateText": "95.3%"
+            },
+            {
+              "date": "2026-12-04",
+              "reviews": 6200,
+              "reviewsText": "6200+",
+              "bad": 292,
+              "badText": "292",
+              "goodRate": 0.953,
+              "goodRateText": "95.3%"
             }
           ],
           "reviews": [
+            {
+              "date": "2026-12-03",
+              "city": "深圳",
+              "user": "c**1",
+              "tag": "实物与描述不符",
+              "content": "这玩意好难吃，感觉自己在吃粉笔"
+            },
+            {
+              "date": "2026-12-03",
+              "city": "深圳",
+              "user": "f**9",
+              "tag": "商品变形/破损/撒漏",
+              "content": "为什么酸奶上脏兮兮的，还有那么多土，买的每个酸奶罐子上面都好脏，真的无语，看到都没有食欲了"
+            },
+            {
+              "date": "2026-12-03",
+              "city": "上海",
+              "user": "c**t",
+              "tag": "口感/口味不佳",
+              "content": "难吃的超乎想象"
+            },
+            {
+              "date": "2026-12-03",
+              "city": "无锡",
+              "user": "z**1",
+              "tag": "口感/口味不佳",
+              "content": "-"
+            },
             {
               "date": "2026-12-03",
               "city": "武汉",
@@ -9715,7 +9798,7 @@ window.__DASHBOARD_DATA__ = {
           "hotwords": [
             {
               "word": "难吃",
-              "count": 88
+              "count": 90
             },
             {
               "word": "不好吃",
@@ -9735,7 +9818,7 @@ window.__DASHBOARD_DATA__ = {
             },
             {
               "word": "好难吃",
-              "count": 13
+              "count": 14
             },
             {
               "word": "保温",
@@ -9765,7 +9848,7 @@ window.__DASHBOARD_DATA__ = {
         },
         {
           "skuName": "原味希腊90g单杯",
-          "updatedAt": "2026-12-03",
+          "updatedAt": "2026-12-04",
           "daily": [
             {
               "date": "2026-08-13",
@@ -10459,9 +10542,53 @@ window.__DASHBOARD_DATA__ = {
               "badText": "183",
               "goodRate": 0.9440000000000001,
               "goodRateText": "94.4%"
+            },
+            {
+              "date": "2026-12-04",
+              "reviews": 2800,
+              "reviewsText": "2800+",
+              "bad": 188,
+              "badText": "188",
+              "goodRate": 0.9440000000000001,
+              "goodRateText": "94.4%"
             }
           ],
           "reviews": [
+            {
+              "date": "2026-12-04",
+              "city": "-",
+              "user": "y**5",
+              "tag": "实物与描述不符/口感/口味不佳",
+              "content": "产品太次 纯纯的粉面勾兑的 大家可别买"
+            },
+            {
+              "date": "2026-12-03",
+              "city": "常州",
+              "user": "不**事",
+              "tag": "口感/口味不佳",
+              "content": "很寡淡、没味道，又噎的慌，像在吃没味道的面粉"
+            },
+            {
+              "date": "2026-12-03",
+              "city": "绵阳",
+              "user": "沙**夏",
+              "tag": "口感/口味不佳",
+              "content": "-"
+            },
+            {
+              "date": "2026-12-03",
+              "city": "武汉",
+              "user": "B**2",
+              "tag": "商品变形/破损/撒漏",
+              "content": "-"
+            },
+            {
+              "date": "2026-12-03",
+              "city": "青岛",
+              "user": "早",
+              "tag": "口感/口味不佳",
+              "content": "这个东西的口感就好像吃了一个什么味道都没有的醇厚毛毯。确认奶油感，确认减糖，没有虚假宣传。但是很难吃。花了钱没办法，只能硬着头皮吃"
+            },
             {
               "date": "2026-12-03",
               "city": "廊坊",
@@ -11748,7 +11875,7 @@ window.__DASHBOARD_DATA__ = {
           "hotwords": [
             {
               "word": "难吃",
-              "count": 55
+              "count": 56
             },
             {
               "word": "不好吃",
@@ -11756,11 +11883,11 @@ window.__DASHBOARD_DATA__ = {
             },
             {
               "word": "口感",
-              "count": 21
+              "count": 22
             },
             {
               "word": "味道",
-              "count": 10
+              "count": 12
             },
             {
               "word": "好难吃",
@@ -11798,7 +11925,7 @@ window.__DASHBOARD_DATA__ = {
         },
         {
           "skuName": "PB干噎2联",
-          "updatedAt": "2026-12-03",
+          "updatedAt": "2026-12-04",
           "daily": [
             {
               "date": "2026-10-16",
@@ -12114,9 +12241,25 @@ window.__DASHBOARD_DATA__ = {
               "badText": "289",
               "goodRate": 0.953,
               "goodRateText": "95.3%"
+            },
+            {
+              "date": "2026-12-04",
+              "reviews": 6300,
+              "reviewsText": "6300+",
+              "bad": 290,
+              "badText": "290",
+              "goodRate": 0.9540000000000001,
+              "goodRateText": "95.4%"
             }
           ],
           "reviews": [
+            {
+              "date": "2026-12-03",
+              "city": "广州",
+              "user": "h**7",
+              "tag": "口感/口味不佳",
+              "content": "太干了，吃得差点背过气去。"
+            },
             {
               "date": "2026-12-03",
               "city": "太原",
@@ -14495,12 +14638,12 @@ window.__DASHBOARD_DATA__ = {
               "count": 7
             },
             {
-              "word": "口味",
+              "word": "太干",
               "count": 5
             },
             {
-              "word": "太干",
-              "count": 4
+              "word": "口味",
+              "count": 5
             },
             {
               "word": "盖子",
@@ -14510,7 +14653,7 @@ window.__DASHBOARD_DATA__ = {
         },
         {
           "skuName": "PB干噎单杯",
-          "updatedAt": "2026-12-03",
+          "updatedAt": "2026-12-04",
           "daily": [
             {
               "date": "2026-10-16",
@@ -14826,6 +14969,15 @@ window.__DASHBOARD_DATA__ = {
               "badText": "30",
               "goodRate": 0.9490000000000001,
               "goodRateText": "94.9%"
+            },
+            {
+              "date": "2026-12-04",
+              "reviews": 580,
+              "reviewsText": "580+",
+              "bad": 30,
+              "badText": "30",
+              "goodRate": 0.9490000000000001,
+              "goodRateText": "94.9%"
             }
           ],
           "reviews": [
@@ -15103,7 +15255,7 @@ window.__DASHBOARD_DATA__ = {
         },
         {
           "skuName": "0蔗糖希腊挤挤袋250g",
-          "updatedAt": "2026-12-03",
+          "updatedAt": "2026-12-04",
           "daily": [
             {
               "date": "2026-11-23",
@@ -15185,6 +15337,15 @@ window.__DASHBOARD_DATA__ = {
               "badText": "0",
               "goodRate": 1,
               "goodRateText": "100%"
+            },
+            {
+              "date": "2026-12-04",
+              "reviews": 50,
+              "reviewsText": "50+",
+              "bad": 0,
+              "badText": "0",
+              "goodRate": 1,
+              "goodRateText": "100%"
             }
           ],
           "reviews": [],
@@ -15198,7 +15359,7 @@ window.__DASHBOARD_DATA__ = {
       "skus": [
         {
           "skuName": "山楂干噎100g",
-          "updatedAt": "2026-12-03",
+          "updatedAt": "2026-12-04",
           "daily": [
             {
               "date": "2026-08-13",
@@ -15892,6 +16053,15 @@ window.__DASHBOARD_DATA__ = {
               "badText": "132",
               "goodRate": 0.9340999999999999,
               "goodRateText": "93.41%"
+            },
+            {
+              "date": "2026-12-04",
+              "reviews": 2500,
+              "reviewsText": "2500",
+              "bad": 164,
+              "badText": "164",
+              "goodRate": 0.9343,
+              "goodRateText": "93.43%"
             }
           ],
           "reviews": [
@@ -16725,7 +16895,7 @@ window.__DASHBOARD_DATA__ = {
       "skus": [
         {
           "skuName": "0蔗糖希腊70g3联/单杯",
-          "updatedAt": "2026-12-03",
+          "updatedAt": "2026-12-04",
           "daily": [
             {
               "date": "2026-08-13",
@@ -17419,6 +17589,15 @@ window.__DASHBOARD_DATA__ = {
               "badText": "未展示",
               "goodRate": null,
               "goodRateText": "未展示"
+            },
+            {
+              "date": "2026-12-04",
+              "reviews": 8000,
+              "reviewsText": "8000+",
+              "bad": null,
+              "badText": "未展示",
+              "goodRate": null,
+              "goodRateText": "未展示"
             }
           ],
           "reviews": [],
@@ -17427,7 +17606,7 @@ window.__DASHBOARD_DATA__ = {
         },
         {
           "skuName": "树莓巴斯克干噎",
-          "updatedAt": "2026-12-03",
+          "updatedAt": "2026-12-04",
           "daily": [
             {
               "date": "2026-11-30",
@@ -17464,6 +17643,15 @@ window.__DASHBOARD_DATA__ = {
               "badText": "26",
               "goodRate": 0.9375,
               "goodRateText": "93.75%"
+            },
+            {
+              "date": "2026-12-04",
+              "reviews": 473,
+              "reviewsText": "473",
+              "bad": 26,
+              "badText": "26",
+              "goodRate": 0.945,
+              "goodRateText": "94.5%"
             }
           ],
           "reviews": [
